@@ -1,0 +1,95 @@
+{
+  "student_metadata": {
+    "name": "Pottabathini Vivekananda",
+    "roll_number": "230077",
+    "course": "Advanced Machine Learning",
+    "exam": "Mid-Semester Examination",
+    "part": "Part B",
+    "task": "Task 1.2",
+    "submission_date": "2026-03-05"
+  },
+
+  "llm_tools_used": [
+    {
+      "tool_name": "ChatGPT",
+      "model": "GPT-5",
+      "provider": "OpenAI"
+    }
+  ],
+
+  "full_llm_interaction_log": [
+    {
+      "interaction_id": 1,
+      "date": "2026-03-05",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5",
+      "task_tag": "Task 1.2",
+      "purpose": "Identifying assumptions embedded in the SBP algorithm",
+      "prompt": "What assumptions does the Stochastic Batch Perceptron algorithm rely on?",
+      "llm_response_used": "Partially",
+      "code_used_verbatim": false,
+      "student_modification": "The assumptions were rewritten and structured according to the assignment format (Assumption, Why Needed, Violation Scenario, Paper Reference).",
+      "how_it_helped": "Helped identify algorithm-specific assumptions such as kernel boundedness, slack constraint usage, and the existence of a low hinge-loss predictor.",
+      "student_verification": "Cross-checked by reading the formulation and assumptions described in Sections 2 and 3 of the paper.",
+      "confidence_level": 4
+    },
+    {
+      "interaction_id": 2,
+      "date": "2026-03-05",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5",
+      "task_tag": "Task 1.2",
+      "purpose": "Understanding how these assumptions affect algorithm behavior",
+      "prompt": "Why does SBP assume the kernel is bounded and why is the slack constraint necessary?",
+      "llm_response_used": "Partially",
+      "code_used_verbatim": false,
+      "student_modification": "The explanation was simplified and rewritten to clearly describe why the algorithm depends on these assumptions.",
+      "how_it_helped": "Clarified the role of the bounded kernel assumption in the theoretical analysis and why slack variables allow handling non-separable data.",
+      "student_verification": "Verified by reviewing the setup and optimization formulation discussed in Section 2 of the paper.",
+      "confidence_level": 4
+    },
+    {
+      "interaction_id": 3,
+      "date": "2026-03-05",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5",
+      "task_tag": "Task 1.2",
+      "purpose": "Refining the violation scenarios for each assumption",
+      "prompt": "Give examples of real-world scenarios where SBP assumptions might fail.",
+      "llm_response_used": "Partially",
+      "code_used_verbatim": false,
+      "student_modification": "The examples were adjusted to match the assumptions discussed in the paper and rewritten concisely.",
+      "how_it_helped": "Provided ideas for describing practical situations where assumptions such as bounded kernels or margin existence might not hold.",
+      "student_verification": "Ensured the scenarios logically connect to the algorithm design and the paper's theoretical setup.",
+      "confidence_level": 4
+    }
+  ],
+
+  "top_5_prompts": [
+    {
+      "rank": 1,
+      "interaction_id": 1,
+      "prompt": "What assumptions does the Stochastic Batch Perceptron algorithm rely on?",
+      "why_important": "Helped identify the core algorithm assumptions needed for Task 1.2."
+    },
+    {
+      "rank": 2,
+      "interaction_id": 2,
+      "prompt": "Why does SBP assume the kernel is bounded and why is the slack constraint necessary?",
+      "why_important": "Improved understanding of why the assumptions are required for the algorithm."
+    },
+    {
+      "rank": 3,
+      "interaction_id": 3,
+      "prompt": "Give examples of scenarios where SBP assumptions might fail.",
+      "why_important": "Helped construct realistic violation scenarios for the assumptions."
+    }
+  ],
+
+  "student_declaration": {
+    "statement": "I declare that this JSON file contains a complete and honest record of my LLM usage for Task 1.2 of Part B.",
+    "understanding_acknowledged": true,
+    "signature": "Pottabathini Vivekananda",
+    "date": "2026-03-05"
+  }
+}
