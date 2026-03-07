@@ -1,0 +1,95 @@
+{
+  "student_metadata": {
+    "name": "Pottabathini Vivekananda",
+    "roll_number": "230077",
+    "course": "Advanced Machine Learning",
+    "exam": "Mid-Semester Examination",
+    "part": "Part B",
+    "task": "Task 3.1",
+    "submission_date": "2026-03-06"
+  },
+
+  "llm_tools_used": [
+    {
+      "tool_name": "ChatGPT",
+      "model": "GPT-5",
+      "provider": "OpenAI"
+    }
+  ],
+
+  "full_llm_interaction_log": [
+    {
+      "interaction_id": 1,
+      "date": "2026-03-06",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5",
+      "task_tag": "Task 3.1",
+      "purpose": "Understanding how to design an ablation experiment for a machine learning algorithm",
+      "prompt": "How should I perform an ablation study on a machine learning algorithm?",
+      "llm_response_used": "Partially",
+      "code_used_verbatim": false,
+      "student_modification": "The ablation experiment design was rewritten and adapted to the SBP algorithm components.",
+      "how_it_helped": "Provided guidance on systematically removing components of the algorithm to observe their impact on performance.",
+      "student_verification": "Ensured the ablation experiments correspond to identifiable components of the SBP algorithm described in the paper.",
+      "confidence_level": 4
+    },
+    {
+      "interaction_id": 2,
+      "date": "2026-03-06",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5",
+      "task_tag": "Task 3.1",
+      "purpose": "Identifying components of the SBP algorithm suitable for ablation",
+      "prompt": "Which components of the Stochastic Batch Perceptron algorithm could be removed or simplified for an ablation study?",
+      "llm_response_used": "Partially",
+      "code_used_verbatim": false,
+      "student_modification": "The chosen components for ablation were selected and described independently in the notebook.",
+      "how_it_helped": "Helped identify candidate components such as the sampling distribution strategy and projection step.",
+      "student_verification": "Checked that the selected components correspond to clearly defined parts of the algorithm described in Section 3 of the paper.",
+      "confidence_level": 4
+    },
+    {
+      "interaction_id": 3,
+      "date": "2026-03-06",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5",
+      "task_tag": "Task 3.1",
+      "purpose": "Structuring the interpretation of ablation results",
+      "prompt": "How should I interpret the results of an ablation study in a machine learning experiment?",
+      "llm_response_used": "Partially",
+      "code_used_verbatim": false,
+      "student_modification": "The interpretation paragraph was written independently and tailored to the observed experimental results.",
+      "how_it_helped": "Provided guidance on explaining how removing components affects model performance.",
+      "student_verification": "Ensured the interpretation reflects the actual outcomes of the ablation experiments performed.",
+      "confidence_level": 4
+    }
+  ],
+
+  "top_5_prompts": [
+    {
+      "rank": 1,
+      "interaction_id": 1,
+      "prompt": "How should I perform an ablation study on a machine learning algorithm?",
+      "why_important": "Helped understand the general methodology for designing ablation experiments."
+    },
+    {
+      "rank": 2,
+      "interaction_id": 2,
+      "prompt": "Which components of the SBP algorithm could be removed for an ablation study?",
+      "why_important": "Helped identify appropriate components of the algorithm to analyze."
+    },
+    {
+      "rank": 3,
+      "interaction_id": 3,
+      "prompt": "How should ablation results be interpreted?",
+      "why_important": "Improved the clarity of the experimental analysis section."
+    }
+  ],
+
+  "student_declaration": {
+    "statement": "I declare that this JSON file contains a complete and honest record of my LLM usage for Task 3.1 of Part B.",
+    "understanding_acknowledged": true,
+    "signature": "Pottabathini Vivekananda",
+    "date": "2026-03-06"
+  }
+}

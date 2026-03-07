@@ -1,0 +1,95 @@
+{
+  "student_metadata": {
+    "name": "Pottabathini Vivekananda",
+    "roll_number": "230077",
+    "course": "Advanced Machine Learning",
+    "exam": "Mid-Semester Examination",
+    "part": "Part B",
+    "task": "Task 3.2",
+    "submission_date": "2026-03-06"
+  },
+
+  "llm_tools_used": [
+    {
+      "tool_name": "ChatGPT",
+      "model": "GPT-5",
+      "provider": "OpenAI"
+    }
+  ],
+
+  "full_llm_interaction_log": [
+    {
+      "interaction_id": 1,
+      "date": "2026-03-06",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5",
+      "task_tag": "Task 3.2",
+      "purpose": "Understanding how to design a failure mode experiment for a machine learning method",
+      "prompt": "How can I construct a failure mode experiment for a machine learning algorithm?",
+      "llm_response_used": "Partially",
+      "code_used_verbatim": false,
+      "student_modification": "The failure scenario was written independently and adapted to the SBP algorithm behavior.",
+      "how_it_helped": "Provided ideas for constructing scenarios where the algorithm may struggle to perform well.",
+      "student_verification": "Ensured the chosen scenario logically relates to the assumptions of the SBP algorithm.",
+      "confidence_level": 4
+    },
+    {
+      "interaction_id": 2,
+      "date": "2026-03-06",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5",
+      "task_tag": "Task 3.2",
+      "purpose": "Linking the failure scenario to algorithm assumptions",
+      "prompt": "How can a failure mode be connected to assumptions of an algorithm?",
+      "llm_response_used": "Partially",
+      "code_used_verbatim": false,
+      "student_modification": "The explanation was rewritten to clearly connect the failure scenario with the assumptions identified earlier in Task 1.2.",
+      "how_it_helped": "Helped structure the reasoning for why the algorithm fails in the constructed scenario.",
+      "student_verification": "Checked that the explanation logically follows from the algorithm assumptions discussed earlier.",
+      "confidence_level": 4
+    },
+    {
+      "interaction_id": 3,
+      "date": "2026-03-06",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5",
+      "task_tag": "Task 3.2",
+      "purpose": "Suggesting a possible improvement to handle the failure case",
+      "prompt": "What kind of modification could help improve a machine learning algorithm when it fails in certain data conditions?",
+      "llm_response_used": "Partially",
+      "code_used_verbatim": false,
+      "student_modification": "The suggested modification was written independently and adapted to the context of the SBP algorithm.",
+      "how_it_helped": "Provided ideas on how algorithm adjustments could address the observed failure.",
+      "student_verification": "Ensured that the suggested modification logically follows from the failure scenario described.",
+      "confidence_level": 4
+    }
+  ],
+
+  "top_5_prompts": [
+    {
+      "rank": 1,
+      "interaction_id": 1,
+      "prompt": "How can I construct a failure mode experiment for a machine learning algorithm?",
+      "why_important": "Helped design the failure scenario required for Task 3.2."
+    },
+    {
+      "rank": 2,
+      "interaction_id": 2,
+      "prompt": "How can a failure mode be connected to algorithm assumptions?",
+      "why_important": "Helped connect the failure scenario with the assumptions discussed earlier."
+    },
+    {
+      "rank": 3,
+      "interaction_id": 3,
+      "prompt": "What modification could help improve an algorithm when it fails in certain cases?",
+      "why_important": "Helped propose a logical improvement to address the identified failure."
+    }
+  ],
+
+  "student_declaration": {
+    "statement": "I declare that this JSON file contains a complete and honest record of my LLM usage for Task 3.2 of Part B.",
+    "understanding_acknowledged": true,
+    "signature": "Pottabathini Vivekananda",
+    "date": "2026-03-06"
+  }
+}

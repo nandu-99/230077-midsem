@@ -1,0 +1,95 @@
+{
+  "student_metadata": {
+    "name": "Pottabathini Vivekananda",
+    "roll_number": "230077",
+    "course": "Advanced Machine Learning",
+    "exam": "Mid-Semester Examination",
+    "part": "Part B",
+    "task": "Task 2.1",
+    "submission_date": "2026-03-06"
+  },
+
+  "llm_tools_used": [
+    {
+      "tool_name": "ChatGPT",
+      "model": "GPT-5",
+      "provider": "OpenAI"
+    }
+  ],
+
+  "full_llm_interaction_log": [
+    {
+      "interaction_id": 1,
+      "date": "2026-03-06",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5",
+      "task_tag": "Task 2.1",
+      "purpose": "Selecting an appropriate toy dataset for reproducing the SBP algorithm",
+      "prompt": "Suggest a simple toy dataset suitable for demonstrating a kernel SVM style classification method.",
+      "llm_response_used": "Partially",
+      "code_used_verbatim": false,
+      "student_modification": "Dataset choice and justification were written in my own words after reviewing the suggestions.",
+      "how_it_helped": "Provided ideas for datasets that are simple yet suitable for demonstrating classification boundaries.",
+      "student_verification": "Verified that the dataset satisfies the assignment requirement of at least 100 samples and multiple features.",
+      "confidence_level": 4
+    },
+    {
+      "interaction_id": 2,
+      "date": "2026-03-06",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5",
+      "task_tag": "Task 2.1",
+      "purpose": "Understanding preprocessing steps for the dataset",
+      "prompt": "What preprocessing steps are usually required before applying kernel SVM style algorithms?",
+      "llm_response_used": "Partially",
+      "code_used_verbatim": false,
+      "student_modification": "The preprocessing explanation was rewritten and simplified for the notebook description.",
+      "how_it_helped": "Helped identify standard preprocessing steps such as feature scaling and dataset splitting.",
+      "student_verification": "Ensured preprocessing steps are consistent with standard machine learning practices.",
+      "confidence_level": 4
+    },
+    {
+      "interaction_id": 3,
+      "date": "2026-03-06",
+      "tool_name": "ChatGPT",
+      "model": "GPT-5",
+      "task_tag": "Task 2.1",
+      "purpose": "Improving the dataset justification explanation",
+      "prompt": "How can I justify the use of a simple toy dataset for demonstrating a machine learning method?",
+      "llm_response_used": "Partially",
+      "code_used_verbatim": false,
+      "student_modification": "The final justification paragraph was written independently based on the conceptual guidance.",
+      "how_it_helped": "Provided guidance on explaining dataset suitability and limitations compared to the original paper's datasets.",
+      "student_verification": "Checked that the reasoning clearly explains dataset suitability and limitations.",
+      "confidence_level": 4
+    }
+  ],
+
+  "top_5_prompts": [
+    {
+      "rank": 1,
+      "interaction_id": 1,
+      "prompt": "Suggest a simple toy dataset suitable for demonstrating a kernel SVM style classification method.",
+      "why_important": "Helped identify an appropriate dataset for the reproduction experiment."
+    },
+    {
+      "rank": 2,
+      "interaction_id": 2,
+      "prompt": "What preprocessing steps are required before applying kernel SVM methods?",
+      "why_important": "Clarified the preprocessing steps required before running the experiment."
+    },
+    {
+      "rank": 3,
+      "interaction_id": 3,
+      "prompt": "How can I justify using a toy dataset for demonstrating a machine learning method?",
+      "why_important": "Helped structure the dataset justification required for Task 2.1."
+    }
+  ],
+
+  "student_declaration": {
+    "statement": "I declare that this JSON file contains a complete and honest record of my LLM usage for Task 2.1 of Part B.",
+    "understanding_acknowledged": true,
+    "signature": "Pottabathini Vivekananda",
+    "date": "2026-03-06"
+  }
+}
